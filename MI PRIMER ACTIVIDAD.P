@@ -1,0 +1,66 @@
+print("¡Hola, mundo!")
+print("Me llamo Python")
+print("Estoy aprendiendo a programar🐍")
+¡Hola, mundo!
+Me llamo Python
+Estoy aprendiendo a programar🐍
+
+#suma
+print(57+24)
+#resta
+print(456-110)
+print("la suma es:",57+24)
+81
+346
+la suma es: 81
+
+#variables
+nombre = "Linda"
+edad = 16
+ciudad = "Bogota"
+nota = 5.0
+print(nombre)
+print(edad)
+print(ciudad)
+print(nota)
+print("vivo en" ,ciudad)
+Linda
+16
+Bogota
+5.0
+vivo en Bogota
+
+#tipos de datos
+#enteros int
+n1= 9373
+n2=979
+print (n1) 
+print(n2)
+
+#float
+n3=876.5
+n4=95.5
+print (n3) 
+print(n4)
+
+print(type(n1))
+print(type(n3)) 
+
+#booleano
+llueve=True
+sol=False
+print(llueve)
+9373
+979
+876.5
+95.5
+<class 'int'>
+<class 'float'>
+True
+
+n1="200"
+n2="300"
+n4=int(n1)
+n5=int(n2)
+print(n4+n5)
+500
